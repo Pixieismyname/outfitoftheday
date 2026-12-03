@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outfit of the Day</title>
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="sv" href="../">
+<style>
+  :root {
+    --bg: #f6f5f2;
+    --card: #ffffff;
+    --text: #1f2326;
+    --muted: #5b6268;
+    --line: #dcdad4;
+    --accent: #2f4858;
+    --on-accent: #ffffff;
+    --note-bg: #fbf3dc;
+    --note-line: #e6d39a;
+    --note-text: #4a3d10;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15181b;
+      --card: #1e2226;
+      --text: #eceae5;
+      --muted: #a4abb1;
+      --line: #32383d;
+      --accent: #9cc3d9;
+      --on-accent: #10202a;
+      --note-bg: #2c2718;
+      --note-line: #57491f;
+      --note-text: #efe2b4;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 17px;
+    line-height: 1.55;
+  }
+  main {
+    max-width: 34rem;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 3rem;
+  }
+  .lang { text-align: right; margin: 0 0 1rem; font-size: 0.95rem; }
+  .lang a { color: var(--accent); font-weight: 600; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 0.25rem; }
+  .lead { color: var(--muted); font-size: 1.1rem; margin: 0 0 1.5rem; }
+  h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; }
+  p { margin: 0 0 0.9rem; }
+  ul, ol { margin: 0 0 0.9rem; padding-left: 1.3rem; }
+  li { margin-bottom: 0.45rem; }
+  .note {
+    background: var(--note-bg);
+    border: 1px solid var(--note-line);
+    color: var(--note-text);
+    border-radius: 12px;
+    padding: 1rem 1.1rem;
+    margin: 0 0 0.9rem;
+  }
+  .note p:last-child { margin-bottom: 0; }
+  .button {
+    display: block;
+    text-align: center;
+    background: var(--accent);
+    color: var(--on-accent);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 0.95rem 1rem;
+    border-radius: 12px;
+    margin: 1.5rem 0 0.6rem;
+  }
+  .button:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+  .support {
+    display: block;
+    text-align: center;
+    border: 1.5px solid var(--accent);
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.8rem 1rem;
+    border-radius: 12px;
+    margin: 0.75rem 0 0.6rem;
+  }
+  .support:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+  .small { color: var(--muted); font-size: 0.92rem; }
+  .iconbox { display: inline-flex; vertical-align: middle; border: 1px solid var(--line); border-radius: 8px; padding: 3px; margin: 0 2px; background: var(--card); }
+  .icon { width: 22px; height: 22px; display: block; }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.95em; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="lang" aria-label="Language"><a href="../" lang="sv" hreflang="sv">Svenska</a></nav>
+  <h1>Outfit of the Day</h1>
+  <p class="lead">An app that picks what to wear.</p>
+
+  <p>Photograph your own clothes and sort the photos into boxes, such as T-shirts, trousers and shoes. The app then draws a random outfit for you every day. If you don't like the suggestion, lock the pieces you want to keep and reroll the rest.</p>
+  <ul>
+    <li>Your photos stay on your phone. The app has no internet access, no account and no ads.</li>
+    <li>Runs on Android 8 and newer. There is no iPhone version.</li>
+    <li>The app is in English.</li>
+  </ul>
+
+  <h2>Read this before you install</h2>
+  <div class="note">
+    <p>The app isn't on Google Play. This is a hobby project, and I can't afford a Google developer account, registering a company and everything else it takes to publish it there.</p>
+    <p>That is why your phone will warn you and ask you to approve several exceptions when you install it. The same goes for every app installed from outside Google Play.</p>
+  </div>
+  <p class="small">Only approve exceptions like these for apps from someone you trust. You can switch the permission off again in the phone's settings once the app is installed.</p>
+
+  <h2>How to install</h2>
+  <ol>
+    <li>Tap the button at the bottom. A page on Jottacloud opens and shows the file.</li>
+    <li>Tap the download button on that page. It looks like this: <span class="iconbox"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0l-4-4m4 4l4-4M5 15v4h14v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span> A zip file downloads to your phone.</li>
+    <li>Open the zip file in your phone's file manager. The app is often called Files or My Files, and the file is in the Downloads folder.</li>
+    <li>Inside the zip file is a file ending in <code>.apk</code>. Tap it.</li>
+    <li>The phone asks whether to allow the file manager to install apps. Allow it.</li>
+    <li>If Google Play Protect warns about an unknown app or developer, choose to install anyway. That choice is sometimes under “More details”.</li>
+    <li>Tap Install and open the app.</li>
+  </ol>
+
+  <a class="button" href="https://jottacloud.com/s/452552995acebfe42339998599074ed8635">Download the app</a>
+  <p class="small">The link goes to a file on Jottacloud.</p>
+
+  <h2>When a new version comes out</h2>
+  <p>Use the same button, download and open the new file the same way, and install it over the old one. Your wardrobe and your photos are kept.</p>
+  <p>Don't uninstall the app first. That deletes the wardrobe and the photos, and there is no backup.</p>
+
+  <h2>Like the app?</h2>
+  <p>The app is free. If you'd like to support the work on it, you're welcome to do so here:</p>
+  <a class="support" href="https://buymeacoffee.com/Pixieal">Buy me a coffee or sponsor the app</a>
+  <p class="small">Entirely optional. The link goes to Buy Me a Coffee.</p>
+</main>
+</body>
+</html>
