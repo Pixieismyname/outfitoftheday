@@ -75,6 +75,8 @@
   }
   .button:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
   .small { color: var(--muted); font-size: 0.92rem; }
+  .iconbox { display: inline-flex; vertical-align: middle; border: 1px solid var(--line); border-radius: 8px; padding: 3px; margin: 0 2px; background: var(--card); }
+  .icon { width: 22px; height: 22px; display: block; }
   code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.95em; }
 </style>
 </head>
@@ -99,18 +101,20 @@
 
   <h2>Så här gör du</h2>
   <ol>
-    <li>Tryck på knappen längst ner. En mapp öppnas i Jottacloud.</li>
-    <li>Tryck på filen som slutar på <code>.apk</code> och ladda ner den.</li>
-    <li>Öppna den nedladdade filen. Telefonen frågar om du vill tillåta installation från den här källan, alltså din webbläsare eller filhanterare. Tillåt det.</li>
+    <li>Tryck på knappen längst ner. En sida på Jottacloud öppnas och visar filen.</li>
+    <li>Tryck på ladda ner-knappen på den sidan. Den ser ut så här: <span class="iconbox"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0l-4-4m4 4l4-4M5 15v4h14v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span> En zip-fil laddas ner till telefonen.</li>
+    <li>Öppna zip-filen i telefonens filhanterare. Appen heter ofta Filer eller Mina filer, och filen ligger i mappen Nedladdningar.</li>
+    <li>Inuti zip-filen finns en fil som slutar på <code>.apk</code>. Tryck på den.</li>
+    <li>Telefonen frågar om du vill tillåta att filhanteraren installerar appar. Tillåt det.</li>
     <li>Om Google Play Protect varnar för en okänd app eller utvecklare väljer du att installera ändå. Ibland ligger det valet under ”Mer information”.</li>
     <li>Tryck på Installera och öppna appen.</li>
   </ol>
 
   <a class="button" href="https://jottacloud.com/s/452552995acebfe42339998599074ed8635">Ladda ner appen</a>
-  <p class="small">Länken går till en delad mapp på Jottacloud.</p>
+  <p class="small">Länken går till en fil på Jottacloud.</p>
 
   <h2>När det kommer en ny version</h2>
-  <p>Använd samma knapp, ladda ner den nya filen och installera den ovanpå den gamla. Din garderob och dina bilder finns kvar.</p>
+  <p>Använd samma knapp, ladda ner och öppna den nya filen på samma sätt och installera den ovanpå den gamla. Din garderob och dina bilder finns kvar.</p>
   <p>Avinstallera inte appen först. Då raderas garderoben och bilderna, och det finns ingen säkerhetskopia.</p>
 
 </main>
